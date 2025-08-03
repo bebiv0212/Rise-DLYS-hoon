@@ -1,0 +1,54 @@
+.school-list {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.open-search-button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: background-color 0.3s;
+  width: 100%;
+}
+
+.open-search-button:hover {
+  background-color: #0056b3;
+}
+
+.selected-school-box {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.selected-school-box h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+}
+
+.school-info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.school-info p {
+  margin: 0;
+  color: #666;
+}
+
+.school-info strong {
+  color: #333;
+  margin-right: 8px;
+}
